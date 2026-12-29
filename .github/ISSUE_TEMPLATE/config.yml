@@ -1,8 +1,11 @@
 blank_issues_enabled: false
 contact_links:
+  - name: Submissions for the 2026 competition are closed — see the final results
+    url: https://ebim-benchmark.github.io/results.html
+    about: New submissions are no longer accepted.
   - name: Questions? Join our Discord
     url: https://discord.gg/pGwRbMRjuH
-    about: For help before submitting, ask in the EBiM community.
+    about: Ask in the EBiM community.
   - name: Competition website & FAQ
     url: https://ebim-benchmark.github.io/faq.html
     about: Rules, timeline, and frequently asked questions.
