@@ -1,41 +1,36 @@
 # EBiM Competition — Submissions
 
-This repository collects **team submissions** for the [EBiM Competition](https://ebim-benchmark.github.io/).
-Teams submit by opening a **New Issue** and choosing either the *Repository Submission* or the
-*Technical Report* form:
+This repository holds the **team submissions** for the 2026 [EBiM Competition](https://ebim-benchmark.github.io/).
 
-**➡ [Submit your work](https://github.com/EBiM-Benchmark/submissions/issues/new/choose)**
+**Submissions for the 2026 competition are closed.** See the
+[final results](https://ebim-benchmark.github.io/results.html).
 
-## Submission window
+## What is in this repository
 
-Submissions are **open now**. The revised schedule: **Phase I — Simulation closes Aug 22, 2026 (AoE)** and **Phase II — Real-Robot Validation closes Sep 12, 2026 (AoE)**. Full schedule on the [competition page](https://ebim-benchmark.github.io/competition.html); questions in [Discord](https://discord.gg/pGwRbMRjuH).
-You may update your submission any time before the deadline by opening a new issue that supersedes the old one.
+Each [issue](https://github.com/EBiM-Benchmark/submissions/issues?q=is%3Aissue) is one team's submission for
+one task. The issues stay here as the public record of the competition.
 
-## What a submission must contain
+- **Phase I — Simulation** closed on Aug 22, 2026 (AoE). Teams filed either a *Repository Submission* or a
+  *Technical Report* for each task.
+- **Phase II — Real-Robot Validation** closed on Sep 12, 2026 (AoE). Advancing teams filed a *Phase II Policy
+  Submission* for each task they competed in.
 
-Your submission is a link to a **public GitHub repository** that contains:
+## What a submission had to contain
 
-1. a **Dockerfile** encapsulating your work, and
+A policy submission was a link to a **public GitHub repository** that contained:
+
+1. a **Dockerfile** encapsulating the team's work, and
 2. a **README** explaining how to run it.
 
-**Source code is not required.** You may optionally link supplementary materials (e.g. Hugging Face model
-weights or datasets) — if you do, your README must include a clear integration guide.
+In Phase II, each submission also pinned the exact commit to be evaluated.
 
-The form also asks whether your solution used the simulator's ground-truth object poses. Both answers are
-valid submissions; solving perception yourself carries a slightly higher scoring weight.
+In Phase I, teams with working technical progress but no deployable policy could file a Technical Report
+instead, which needed no Dockerfile.
 
-Alternatively, teams with working technical progress but no deployable policy may file a **Technical Report**
-instead, using the *Technical Report* form on the same New Issue page. A Technical Report needs no Dockerfile
-and is assessed on technical maturity and readiness rather than on a runnable policy; it is weighted at 0.65
-of a policy submission's scale. You may choose either pathway, per task.
+## Evaluation
 
-## How submissions are verified
-
-- One issue per team **per task** (submit separate issues if you compete in multiple tasks).
-- Each submission's **team name + point-of-contact email** are verified against the registration records.
-  Unregistered submissions are not evaluated.
-- All real-robot bench testing and official evaluation are run by the organizers (see the
-  [competition timeline](https://ebim-benchmark.github.io/competition.html)).
+The organizers ran all official evaluation, including the real-robot bench testing. The rules are on the
+[competition page](https://ebim-benchmark.github.io/competition.html).
 
 ## Questions
 
